@@ -49,7 +49,7 @@ export default function TermekKartya({akcio, keszlet, ertekeles,nev,ar}){
             )
         }
     }
-    if(keszlet>3){
+    if(keszlet>5){
         if(akcio>0){
             return(
                 <>
