@@ -12,6 +12,7 @@ export default function TermekKartya({akcio, keszlet, ertekeles,nev,ar}){
                 <article className="cardelfogyott">
                     <h1 className="cim">{nev}</h1>
                     <button className="card-button:disabled">kosárba</button>
+                    <p>elfogyott</p>
                 </article>
             </main>
             </>
