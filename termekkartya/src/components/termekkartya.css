@@ -1,0 +1,43 @@
+.akciovan{
+    text-align: right;
+}
+.piros{
+    color: red;
+}
+
+.card{
+    width: 300px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  transition: transform 0.2s ease;
+}
+
+.cim{
+    font-size: medium;
+}
+.cardelfogyott{
+    width: 300px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    transition: transform 0.2s ease;
+    opacity: 0.5;
+    color: red;
+}
+
+.card-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.narancs{
+    color: orange;
+}
+.zod{
+    color: green;
+}
